@@ -7,3 +7,6 @@ List of CCs from [IPEDS 2024 Dataset](https://nces.ed.gov/ipeds/), selected for 
 # Config
 In a `.env` file:
 `API_KEY = <Serper API key>`
+
+# Method
+Not all the websites we collect will be syllabi, thus we iterate between running the script and manually checking syllabi.
