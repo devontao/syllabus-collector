@@ -1,0 +1,22 @@
+paths:
+  raw: data/raw
+  unsampled: data/processed/unsampled_institutions
+  sampled: data/processed/sampled_institutions
+  processed: data/processed
+  PDF: data/processed/final/PDF
+  csv: data/processed/final/csv
+courses: 
+  - introduction to programming
+  - data structures
+  - algorithms
+  - operating systems
+  - machine learning
+years:
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+inst_types:
+  - R1
+  - LAC
+  - CC
